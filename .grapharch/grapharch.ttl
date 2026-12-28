@@ -1,5 +1,6 @@
 @prefix ga: <https://ekgf.org/ontology/grapharch#> .
 @prefix dct: <http://purl.org/dc/terms/> .
+@prefix artgov: <https://ekgf.org/ontology/artifact-governance#> .
 <urn:principles> a ga:Project; ga:repository <https://github.com/EKGF/principles>; dct:title "EKG Principles"; ga:contentSource "docs"; ga:includeRoot "."; ga:collector <urn:principles:nav>; ga:target <urn:principles:site> .
 <urn:principles:nav> a ga:CollectorUse ; ga:collectorType ga:DocumentationNavigationCollector; ga:source "docs"; ga:navigationProfile <urn:principles:profile> .
 <urn:principles:site> a ga:Target; ga:scope <urn:principles:scope>; ga:profile <urn:principles:profile>; ga:renderer ga:WebsiteRenderer; ga:publicationUrl <https://ekgf.org/principles/>; ga:destination "principles" .
@@ -16,3 +17,7 @@
 <urn:principles:unsplash> a ga:RemoteImageSource ;
     ga:hostPattern "images.unsplash.com" ;
     ga:pathPrefix "/photo-" .
+
+# Family "Method", described in https://github.com/EKGF/.github/blob/main/.grapharch/families.ttl
+<https://github.com/EKGF/principles> a artgov:Repository ;
+    artgov:inFamily <urn:uuid:dbac5496-b145-41ca-8162-6e95a912ec6f> .
